@@ -9,7 +9,12 @@ app.listen(port, () => console.log(`SkillSwap API running on http://localhost:${
 const express = require('express');
 const cors = require('cors');
 
+const express = require('express');
+const cors = require('cors');
+
 const app = express();
 
 app.use(cors({ origin: process.env.FRONTEND_URL }));
 app.use(express.json());
+
+// your routes stay below
